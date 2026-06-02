@@ -1,0 +1,79 @@
+/* Tarifa Section */
+.tarifa-section {
+    padding: 80px 0;
+    background: var(--background-alt);
+}
+
+.tarifa-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 40px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.precio {
+    margin-bottom: 30px;
+}
+
+.precio strong {
+    display: block;
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.precio span {
+    display: block;
+    font-size: 1.1rem;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+.evaluacion-inicial {
+    margin: 30px 0;
+    padding: 25px;
+    background: var(--background-alt);
+    border-radius: var(--radius);
+    border-left: 4px solid var(--primary);
+    text-align: left;
+}
+
+.evaluacion-inicial h3 {
+    color: var(--primary);
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.evaluacion-inicial p {
+    margin: 0;
+    color: var(--text);
+}
+
+.tarifa-btn {
+    font-size: 1.2rem;
+    padding: 18px 36px;
+}
+
+@media (max-width: 768px) {
+    .tarifa-section {
+        padding: 60px 0;
+    }
+    
+    .tarifa-card {
+        padding: 30px 20px;
+    }
+    
+    .precio strong {
+        font-size: 2rem;
+    }
+    
+    .evaluacion-inicial {
+        padding: 20px 15px;
+        margin: 25px 0;
+    }
+}
+

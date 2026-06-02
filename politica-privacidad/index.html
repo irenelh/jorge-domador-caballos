@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad | Jorge Sánchez - Domador de Caballos</title>
+    <meta name="description" content="Política de privacidad del sitio web de Jorge Sánchez, domador profesional de caballos en Segovia.">
+    <link rel="canonical" href="https://jorgeesanchez.com/politica-privacidad/">
+    <meta property="og:title" content="Política de Privacidad | Jorge Sánchez">
+    <meta property="og:description" content="Política de privacidad del sitio web de Jorge Sánchez, domador profesional de caballos en Segovia.">
+    <meta property="og:url" content="https://jorgeesanchez.com/politica-privacidad/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/sections/legal-page.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Navigation will be inserted here by JavaScript -->
+
+    <main>
+        <div class="legal-page">
+            <a href="/" class="back-link">← Volver al inicio</a>
+
+            <h1>Política de Privacidad</h1>
+
+            <h2>1. Responsable del tratamiento</h2>
+            <p><strong>Titular de la web:</strong> Jorge Sánchez<br>
+            <strong>NIF / CIF:</strong> [Tu NIF]<br>
+            <strong>Domicilio:</strong> Segovia, España<br>
+            <strong>Correo de contacto:</strong> contacto@jorgeesanchez.com</p>
+
+            <h2>2. Finalidades del tratamiento de datos</h2>
+            <p>Recopilo datos personales para los siguientes fines:</p>
+            <ul>
+                <li>Gestionar suscripciones a la newsletter.</li>
+                <li>Enviar comunicaciones informativas y de valor (consejos de equitación, actualizaciones, novedades).</li>
+                <li>Responder consultas enviadas desde formularios de contacto.</li>
+                <li>Analizar el uso del sitio mediante herramientas de analítica (por ejemplo, Google Analytics).</li>
+            </ul>
+
+            <h2>3. Legitimación</h2>
+            <p>El tratamiento se basa en tu consentimiento explícito, que otorgas al marcar la casilla de aceptación ("He leído y acepto la política de privacidad").</p>
+
+            <h2>4. Datos que se recopilan</h2>
+            <p>Podré recopilar:</p>
+            <ul>
+                <li>Tu correo electrónico.</li>
+                <li>En su caso, nombre u otros datos que proporciones voluntariamente.</li>
+                <li>Datos técnicos (IP, tipo de navegador, páginas vistas) mediante cookies de analítica.</li>
+            </ul>
+
+            <h2>5. Conservación de los datos</h2>
+            <p>Los datos personales se conservarán mientras mantengas activa tu suscripción o hasta que solicites su supresión. Una vez cumplida la finalidad, se borrarán con medidas de seguridad.</p>
+
+            <h2>6. Destinatarios / cesiones de datos</h2>
+            <p>No cederé tus datos a terceros salvo:</p>
+            <ul>
+                <li>Obligaciones legales.</li>
+                <li>Proveedores con los que trabaje (hosting, servicios de email marketing).</li>
+                <li>Servicios de analítica y terceros que usas (Google Analytics, YouTube, redes sociales) si aceptas las cookies correspondientes.</li>
+            </ul>
+
+            <h2>7. Cookies y seguimiento</h2>
+            <p>Uso cookies técnicas necesarias. También uso cookies analíticas de Google Analytics y posibles cookies de terceros (YouTube, redes sociales).<br>
+            Tienes derecho a aceptar o rechazar esas cookies mediante el banner correspondiente.</p>
+
+            <h2>8. Derechos que tienes</h2>
+            <p>Puedes ejercer:</p>
+            <ul>
+                <li>Acceso</li>
+                <li>Rectificación</li>
+                <li>Supresión</li>
+                <li>Oposición</li>
+                <li>Limitación del tratamiento</li>
+                <li>Portabilidad</li>
+            </ul>
+            <p>Para ejercitar esos derechos, escríbeme a contacto@jorgeesanchez.com, acreditando tu identidad.</p>
+
+            <h2>9. Medidas de seguridad</h2>
+            <p>Implemento medidas técnicas y organizativas apropiadas para proteger tus datos frente a acceso no autorizado, alteración, divulgación o destrucción.</p>
+
+            <h2>10. Menores</h2>
+            <p>Si eres menor de 14 años, por favor no envíes datos personales sin el consentimiento de tus padres o tutores.</p>
+        </div>
+    </main>
+
+    <!-- Footer will be inserted here by JavaScript -->
+    <div id="footer"></div>
+
+    <script type="module">
+        import { LegalPage } from '../js/components/legal-page.js';
+        import { loadNavigation } from '../js/components/navigation.js';
+        import { loadFooter } from '../js/components/footer.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadNavigation();
+            loadFooter();
+            LegalPage.initNavigation();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+@import 'variables.css';
+@import 'reset.css';
+@import 'typography.css';
+@import 'layout.css';
+@import 'components.css';
+@import 'components/navigation.css';
+@import 'sections/hero.css';
+@import 'sections/storytelling.css';
+@import 'sections/truths.css';
+@import 'sections/timeline.css';
+@import 'sections/case-study.css';
+@import 'sections/services.css';
+@import 'sections/education-problem.css';
+@import 'sections/rider-education.css';
+@import 'sections/testimonials.css';
+@import 'sections/email-subscription.css';
+@import 'sections/faq.css';
+@import 'sections/gallery.css';
+@import 'sections/bio.css';
+@import 'sections/footer.css';
+@import 'sections/footer-new.css';
+/* Remove duplicate imports */
+@import 'utilities.css';
+@import 'animations.css';
+@import 'responsive.css';
+/* Conditionally load these CSS only when needed */
+@import 'doma-potros.css';
+@import 'comprar-caballo.css';
+@import 'corregir-vicios.css';
+@import 'clases-equitacion.css';
+@import 'sections/help-assessment.css';
+@import 'sections/por-que-elegirme.css';
+@import 'sections/ubicacion.css';
+@import 'sections/que-te-trae-aqui.css';
+@import 'sections/blog.css';
+@import 'utilities.css';
+@import 'animations.css';
+@import 'responsive.css';
+

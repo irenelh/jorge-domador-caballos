@@ -1,0 +1,4 @@
+/* Blog styles - refactored into modular components */
+/* Main imports for blog functionality */
+@import 'blog/hero.css';
+@import 'blog/posts.css';

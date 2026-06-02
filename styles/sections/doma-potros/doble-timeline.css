@@ -1,0 +1,97 @@
+/* Doble Timeline Section */
+.doble-timeline-section {
+    padding: 80px 0;
+    background: var(--white);
+}
+
+.timeline-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.timeline {
+    background: var(--background-alt);
+    border-radius: var(--radius);
+    padding: 30px;
+    box-shadow: var(--shadow);
+}
+
+.timeline-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary);
+}
+
+.timeline-track {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.timeline-checkpoint {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+}
+
+.checkpoint-marker {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.checkpoint-content {
+    text-align: center;
+    padding: 0 10px;
+}
+
+.checkpoint-content h4 {
+    margin: 0 0 5px;
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.checkpoint-content p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--text-light);
+}
+
+.timeline-connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    width: 4px;
+    position: relative;
+}
+
+.connector-line {
+    width: 4px;
+    height: 20px;
+    background: var(--primary);
+    flex-grow: 1;
+}
+
+.connector-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primary);
+    margin: 5px 0;
+}

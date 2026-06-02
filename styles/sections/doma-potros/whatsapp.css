@@ -1,0 +1,36 @@
+/* WhatsApp Button with Text */
+.whatsapp-btn {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 50px;
+    background: #25D366;
+    color: white;
+    font-weight: 700;
+    gap: 10px;
+    right: 20px;
+    bottom: 20px;
+    position: fixed;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.8);
+    transition: var(--transition);
+}
+
+.whatsapp-btn.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-text {
+    font-size: 14px;
+    white-space: nowrap;
+}
+

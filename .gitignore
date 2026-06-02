@@ -1,0 +1,35 @@
+# Videos pesados (subir a CDN/YouTube en su lugar)
+assets/videos/hero/*.mp4
+assets/videos/content/domar-caballos-madrid.mp4
+
+# Videos placeholder (0 bytes, sin contenido real)
+assets/videos/content/clip-*.mp4
+assets/videos/content/trueno.mp4
+assets/videos/testimonials/*.mp4
+
+# Imágenes placeholder (menos de 1KB)
+assets/images/heroes/poster.webp
+assets/images/services/compra-service.webp
+assets/images/services/compraventa.gif
+assets/images/services/doma-service.webp
+assets/images/services/doma.gif
+assets/images/services/online-service.webp
+assets/images/services/online.gif
+assets/images/services/vicios-service.webp
+assets/images/services/vicios.gif
+assets/images/content/legado-campo.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env files
+.env
+.env.local

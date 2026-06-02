@@ -1,0 +1,9 @@
+/* Import all component styles */
+@import 'sections/clases-equitacion/hero.css';
+@import 'sections/clases-equitacion/beneficios.css';
+@import 'sections/clases-equitacion/modalidades.css';
+@import 'sections/clases-equitacion/proceso.css';
+@import 'sections/clases-equitacion/testimonios.css';
+@import 'sections/clases-equitacion/videos.css';
+@import 'sections/clases-equitacion/precios.css';
+@import 'sections/clases-equitacion/faq.css';

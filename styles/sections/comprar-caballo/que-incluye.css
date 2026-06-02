@@ -1,0 +1,51 @@
+/* Que Incluye Section */
+.incluye-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--background), var(--white));
+}
+
+.incluye-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 40px;
+    box-shadow: var(--shadow);
+}
+
+.incluye-lista {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.incluye-lista li {
+    padding-left: 30px;
+    position: relative;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: var(--text);
+}
+
+.incluye-lista li:last-child {
+    margin-bottom: 0;
+}
+
+.incluye-lista li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .incluye-section {
+        padding: 60px 0;
+    }
+    
+    .incluye-card {
+        padding: 30px 20px;
+    }
+}

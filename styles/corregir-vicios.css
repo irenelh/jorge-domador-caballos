@@ -1,0 +1,10 @@
+/* Import all component styles */
+@import 'sections/corregir-vicios/hero.css';
+@import 'sections/corregir-vicios/dolor.css';
+@import 'sections/corregir-vicios/causas.css';
+@import 'sections/corregir-vicios/metodologia.css';
+@import 'sections/corregir-vicios/caso-exito.css';
+@import 'sections/corregir-vicios/que-incluye.css';
+@import 'sections/corregir-vicios/tarifa.css';
+@import 'sections/corregir-vicios/faq.css';
+@import 'sections/corregir-vicios/rol-propietario.css';

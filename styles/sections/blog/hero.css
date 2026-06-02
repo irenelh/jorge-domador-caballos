@@ -1,0 +1,26 @@
+/* Blog Hero Section */
+.blog-hero {
+    padding: 140px 0 80px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    text-align: center;
+}
+
+.blog-hero .hero-content h1 {
+    color: var(--white);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+    font-family: 'Playfair Display', serif;
+}
+
+.blog-hero .hero-content .sub {
+    color: var(--white);
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .blog-hero {
+        padding: 100px 0 60px;
+    }
+}
+

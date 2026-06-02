@@ -1,0 +1,42 @@
+.text-center {
+    text-align: center;
+}
+
+.accent-bg {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.accent-bg h2, .accent-bg h3 {
+    color: var(--white);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Utility for mobile menu open state */
+body.menu-open {
+    overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}

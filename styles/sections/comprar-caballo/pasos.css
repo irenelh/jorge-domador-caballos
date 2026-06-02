@@ -1,0 +1,78 @@
+/* Pasos Section */
+.pasos-section {
+    padding: 80px 0;
+    background: var(--background);
+    position: relative;
+}
+
+.pasos-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.paso-item {
+    display: flex;
+    align-items: flex-start;
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 30px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+}
+
+.paso-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.paso-numero, .paso-extra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: var(--white);
+    font-weight: 900;
+    font-size: 1.5rem;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.paso-numero {
+    background: var(--primary);
+}
+
+.paso-extra {
+    background: var(--cta);
+}
+
+.paso-content {
+    flex-grow: 1;
+}
+
+.paso-content h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.paso-content p {
+    margin: 0;
+    color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+    .pasos-section {
+        padding: 60px 0;
+    }
+    
+    .paso-item {
+        padding: 20px;
+    }
+}
+

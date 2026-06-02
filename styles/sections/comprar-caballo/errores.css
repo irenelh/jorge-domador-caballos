@@ -1,0 +1,80 @@
+/* Errores Comunes Section */
+.errores-section {
+    padding: 80px 0;
+    background: var(--background-alt);
+    position: relative;
+}
+
+.errores-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="1" fill="%23164e36" opacity="0.08"/></svg>') repeat;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.errores-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.errores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.error-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 30px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+    border-left: 4px solid #cb3a31;
+}
+
+.error-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.error-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.error-card h3 {
+    color: #cb3a31;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.error-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+@media (max-width: 768px) {
+    .errores-section {
+        padding: 60px 0;
+    }
+    
+    .error-card {
+        padding: 25px;
+    }
+    
+    .error-icon {
+        font-size: 2.5rem;
+    }
+}
+

@@ -1,0 +1,356 @@
+.ubicacion-section {
+    padding: 80px 0;
+    background: var(--white);
+    position: relative;
+}
+
+.ubicacion-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.ubicacion-section .section-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.ubicacion-section .section-header h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+}
+
+.ubicacion-section .section-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--cta));
+    border-radius: 4px;
+}
+
+.location-icon {
+    font-size: 3rem;
+    color: var(--primary);
+    opacity: 0.8;
+    margin-top: 10px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.ubicacion-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.ubicacion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.ubicacion-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ubicacion-intro {
+    font-size: 1.15rem;
+    color: var(--text);
+    line-height: 1.7;
+    margin: 0;
+    font-weight: 500;
+}
+
+.ubicacion-info p {
+    font-size: 1.1rem;
+    color: var(--text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ubicacion-opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.opcion-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px 20px;
+    background: var(--background-alt);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--primary);
+}
+
+.opcion-item:hover {
+    background: rgba(22, 78, 54, 0.05);
+    transform: translateX(5px);
+}
+
+.opcion-icon {
+    font-size: 1.2rem;
+    color: var(--primary);
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.opcion-item p {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--text);
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.ubicacion-zonas {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.ubicacion-zonas h3 {
+    color: var(--primary);
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.zonas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.zona-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 20px;
+    background: var(--background-alt);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--cta);
+}
+
+.zona-item:hover {
+    background: rgba(172, 136, 31, 0.1);
+    transform: translateX(5px);
+}
+
+.zona-icon {
+    font-size: 1.2rem;
+    color: var(--cta);
+    flex-shrink: 0;
+}
+
+.zona-item span {
+    font-size: 1.1rem;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.zona-nota {
+    font-size: 1rem;
+    color: var(--text-light);
+    font-style: italic;
+    margin: 0;
+    padding-top: 10px;
+    border-top: 1px solid rgba(22, 78, 54, 0.1);
+}
+
+.ubicacion-cta {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ubicacion-cta .btn {
+    background: var(--primary);
+    color: var(--white);
+    font-size: 1.1rem;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.ubicacion-cta .btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(22, 78, 54, 0.2);
+}
+
+@media (max-width: 992px) {
+    .ubicacion-section {
+        padding: 60px 0;
+    }
+    
+    .ubicacion-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .ubicacion-content {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .ubicacion-section {
+        padding: 50px 0;
+    }
+    
+    .ubicacion-section .container {
+        padding: 0 15px;
+    }
+    
+    .ubicacion-section .section-header {
+        margin-bottom: 40px;
+    }
+    
+    .ubicacion-section .section-header h2 {
+        font-size: clamp(1.8rem, 4vw, 2.3rem);
+    }
+    
+    .ubicacion-content {
+        gap: 35px;
+    }
+    
+    .ubicacion-grid {
+        gap: 30px;
+    }
+    
+    .ubicacion-info {
+        gap: 15px;
+    }
+    
+    .ubicacion-intro {
+        font-size: 1.05rem;
+    }
+    
+    .ubicacion-info p {
+        font-size: 1rem;
+    }
+    
+    .opcion-item {
+        padding: 12px 15px;
+    }
+    
+    .opcion-item p {
+        font-size: 1rem;
+    }
+    
+    .ubicacion-zonas {
+        gap: 18px;
+    }
+    
+    .ubicacion-zonas h3 {
+        font-size: 1.2rem;
+    }
+    
+    .zona-item {
+        padding: 10px 15px;
+    }
+    
+    .zona-item span {
+        font-size: 1.05rem;
+    }
+    
+    .ubicacion-cta .btn {
+        font-size: 1rem;
+        padding: 12px 25px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .ubicacion-section {
+        padding: 40px 0;
+    }
+    
+    .ubicacion-section .container {
+        padding: 0 10px;
+    }
+    
+    .ubicacion-section .section-header {
+        margin-bottom: 30px;
+    }
+    
+    .ubicacion-section .section-header h2 {
+        font-size: clamp(1.6rem, 4vw, 2rem);
+    }
+    
+    .ubicacion-content {
+        gap: 25px;
+    }
+    
+    .ubicacion-grid {
+        gap: 25px;
+    }
+    
+    .ubicacion-info {
+        gap: 12px;
+    }
+    
+    .ubicacion-intro {
+        font-size: 1rem;
+    }
+    
+    .ubicacion-info p {
+        font-size: 0.95rem;
+    }
+    
+    .opcion-item {
+        padding: 10px 12px;
+    }
+    
+    .opcion-item p {
+        font-size: 0.95rem;
+    }
+    
+    .ubicacion-zonas {
+        gap: 15px;
+    }
+    
+    .ubicacion-zonas h3 {
+        font-size: 1.1rem;
+    }
+    
+    .zona-item {
+        padding: 8px 12px;
+    }
+    
+    .zona-item span {
+        font-size: 1rem;
+    }
+    
+    .ubicacion-cta .btn {
+        font-size: 0.95rem;
+        padding: 10px 20px;
+        width: 100%;
+    }
+}

@@ -1,0 +1,11 @@
+/* Import all component styles */
+@import 'sections/comprar-caballo/hero.css';
+@import 'sections/comprar-caballo/dolor.css';
+@import 'sections/comprar-caballo/errores.css';
+@import 'sections/comprar-caballo/pasos.css';
+@import 'sections/comprar-caballo/caso-exito.css';
+@import 'sections/comprar-caballo/que-incluye.css';
+@import 'sections/comprar-caballo/tarifa.css';
+@import 'sections/comprar-caballo/testimonios.css';
+@import 'sections/comprar-caballo/faq.css';
+

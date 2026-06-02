@@ -1,0 +1,104 @@
+/* Responsive adjustments for doma-potros */
+@media (max-width: 992px) {
+    .planes-cards {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    
+    .timeline-track {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    
+    .timeline-checkpoint {
+        flex-direction: row;
+        width: 100%;
+        align-items: flex-start;
+    }
+    
+    .checkpoint-marker {
+        margin-right: 15px;
+        margin-bottom: 0;
+    }
+    
+    .checkpoint-content {
+        text-align: left;
+    }
+    
+    .paso-item {
+        flex-direction: column;
+    }
+    
+    .paso-numero {
+        margin-bottom: 15px;
+        margin-right: 0;
+    }
+    
+    .intro-content {
+        padding: 40px 25px;
+    }
+    
+    .intro-content h2 {
+        font-size: 2.2rem;
+    }
+    
+    .intro-content p {
+        font-size: 1.15rem;
+    }
+    
+    .intro-features {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .empatia-content {
+        padding: 30px 20px;
+    }
+    
+    .empatia-content p {
+        font-size: 1.25rem;
+    }
+    
+    .whatsapp-btn {
+        padding: 10px;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        justify-content: center;
+    }
+    
+    .whatsapp-text {
+        display: none;
+    }
+    
+    .inversion-info {
+        padding: 30px 20px;
+    }
+    
+    .precio strong {
+        font-size: 2rem;
+    }
+    
+    .intro-section {
+        padding: 70px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .doma-hero {
+        min-height: auto;
+        padding: 100px 0 60px;
+    }
+    
+    .doma-hero .hero-content {
+        padding: 0 15px;
+        text-align: center;
+    }
+    
+    .diagnostico-form {
+        padding: 30px 20px;
+    }
+}
+

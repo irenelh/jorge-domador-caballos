@@ -1,0 +1,176 @@
+/* Precios Section */
+.precios-section {
+    padding: 80px 0;
+    background: var(--white);
+    position: relative;
+}
+
+.precios-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.precio-card {
+    background: var(--background-alt);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.precio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.precio-card.destacado {
+    background: var(--white);
+    transform: scale(1.05);
+    z-index: 1;
+    border: 2px solid var(--cta);
+}
+
+.precio-card.destacado:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.precio-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: var(--cta);
+    color: var(--white);
+    padding: 8px 15px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    border-bottom-left-radius: var(--radius);
+}
+
+.precio-header {
+    padding: 30px;
+    text-align: center;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.precio-header h3 {
+    margin: 0 0 20px;
+    font-size: 1.8rem;
+    color: var(--primary);
+}
+
+.precio-monto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.precio-cantidad {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    line-height: 1;
+}
+
+.precio-periodo {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-top: 5px;
+}
+
+.precio-caracteristicas {
+    list-style: none;
+    padding: 30px;
+    margin: 0;
+}
+
+.precio-caracteristicas li {
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+.precio-caracteristicas li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.precio-packs {
+    padding: 0 30px;
+}
+
+.precio-packs p {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.pack {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 8px;
+}
+
+.pack-nombre {
+    font-size: 0.95rem;
+}
+
+.pack-precio {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.programa-nota {
+    padding: 0 30px;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.precio-btn {
+    margin: 20px 30px 30px;
+}
+
+@media (max-width: 992px) {
+    .precio-card.destacado {
+        transform: scale(1);
+    }
+    
+    .precio-card.destacado:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .precios-section {
+        padding: 60px 0;
+    }
+    
+    .precio-header, 
+    .precio-caracteristicas, 
+    .precio-packs,
+    .programa-nota {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .precio-btn {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+

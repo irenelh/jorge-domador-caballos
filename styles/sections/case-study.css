@@ -1,0 +1,48 @@
+.case-study {
+    background: var(--primary);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.case-study h2 {
+    color: var(--white);
+}
+
+.case-study p {
+    color: var(--white);
+    opacity: 0.9;
+}
+
+.case-video {
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.case-video video {
+    width: 100%;
+    display: block;
+    border-radius: var(--radius);
+    cursor: default;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        padding: 40px 0;
+    }
+    
+    .case-video {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+    
+    .case-video video {
+        width: 100%;
+        height: auto;
+    }
+}
+

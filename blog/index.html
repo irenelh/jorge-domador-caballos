@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Jorge Sánchez - Domador de Caballos</title>
+    <meta name="description" content="Artículos, consejos y experiencias sobre equitación, doma de caballos y comportamiento equino por Jorge Sánchez.">
+    <link rel="canonical" href="https://jorgeesanchez.com/blog/">
+    <meta property="og:title" content="Blog | Jorge Sánchez - Domador de Caballos">
+    <meta property="og:description" content="Artículos, consejos y experiencias sobre equitación, doma de caballos y comportamiento equino.">
+    <meta property="og:url" content="https://jorgeesanchez.com/blog/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://jorgeesanchez.com/assets/images/heroes/poster.webp">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blog | Jorge Sánchez - Domador de Caballos">
+    <meta name="twitter:description" content="Artículos, consejos y experiencias sobre equitación, doma de caballos y comportamiento equino.">
+    <meta name="twitter:image" content="https://jorgeesanchez.com/assets/images/heroes/poster.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/sections/blog.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+    <!-- Navigation will be inserted here by JavaScript -->
+
+    <main id="contenido-principal">
+        <section class="blog-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Blog</h1>
+                    <p class="sub">Artículos, consejos y experiencias sobre equitación y comportamiento equino</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-posts-section">
+            <div class="container">
+                <div class="blog-posts-grid">
+                    <!-- Blog posts will be loaded here -->
+                    <p style="text-align: center; color: var(--text-light); padding: 60px 20px;">
+                        Próximamente encontrarás aquí artículos sobre doma, equitación y el trabajo con caballos.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be inserted here by JavaScript -->
+    <div id="footer"></div>
+
+    <script type="module">
+        import { loadNavigation } from '../js/components/navigation.js';
+        import { loadFooter } from '../js/components/footer.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadNavigation();
+            loadFooter();
+
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

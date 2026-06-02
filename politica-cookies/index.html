@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Cookies | Jorge Sánchez - Domador de Caballos</title>
+    <meta name="description" content="Política de cookies del sitio web de Jorge Sánchez, domador profesional de caballos en Segovia.">
+    <link rel="canonical" href="https://jorgeesanchez.com/politica-cookies/">
+    <meta property="og:title" content="Política de Cookies | Jorge Sánchez">
+    <meta property="og:description" content="Política de cookies del sitio web de Jorge Sánchez, domador profesional de caballos en Segovia.">
+    <meta property="og:url" content="https://jorgeesanchez.com/politica-cookies/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/sections/legal-page.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Navigation will be inserted here by JavaScript -->
+
+    <main>
+        <div class="legal-page">
+            <a href="/" class="back-link">← Volver al inicio</a>
+
+            <h1>Política de Cookies</h1>
+
+            <h2>1. ¿Qué son las cookies?</h2>
+            <p>Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo cuando visitas un sitio web. Sirven para recordar tus preferencias, reconocer tu sesión o analizar cómo utilizas la web.</p>
+
+            <h2>2. Tipos de cookies que utilizamos</h2>
+
+            <h3>a) Cookies técnicas o necesarias</h3>
+            <ul>
+                <li>Son imprescindibles para el funcionamiento de la web.</li>
+                <li>Ejemplo: recordar si aceptaste o rechazaste las cookies, mantener la sesión iniciada, mostrar correctamente los contenidos.</li>
+            </ul>
+
+            <h3>b) Cookies de análisis</h3>
+            <p>Nos permiten medir y analizar el uso que hacen los usuarios de la web.</p>
+            <ul>
+                <li><strong>Google Analytics:</strong> recopila datos anónimos de navegación como páginas visitadas, tiempo de permanencia o dispositivo usado.</li>
+                <li><strong>Proveedor:</strong> Google LLC (Estados Unidos).</li>
+                <li><strong>Más info:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Google Analytics</a>.</li>
+            </ul>
+
+            <h3>c) Cookies de terceros (contenido embebido y redes sociales)</h3>
+            <p>Algunas páginas pueden incluir contenidos de terceros, por ejemplo:</p>
+            <ul>
+                <li>YouTube (vídeos incrustados).</li>
+                <li>Instagram, Facebook o similares (botones sociales).</li>
+            </ul>
+            <p>Estos terceros pueden instalar cookies con fines analíticos o de marketing cuando interactúas con sus servicios.</p>
+
+            <h2>3. ¿Cómo puedes gestionar las cookies?</h2>
+            <p>Al entrar en la web aparece un banner de cookies que te permite:</p>
+            <ul>
+                <li>Aceptar todas las cookies.</li>
+                <li>Rechazar las cookies no necesarias.</li>
+                <li>Configurar tus preferencias.</li>
+            </ul>
+
+            <p>Además, puedes eliminar o bloquear las cookies en cualquier momento desde la configuración de tu navegador:</p>
+            <ul>
+                <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener">Google Chrome</a></li>
+                <li><a href="https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web-rastrear-preferencias" target="_blank" rel="noopener">Mozilla Firefox</a></li>
+                <li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari</a></li>
+                <li><a href="https://support.microsoft.com/es-es/windows/eliminar-y-administrar-cookies-168dab11-0753-043d-7c16-ede5947fc64d" target="_blank" rel="noopener">Microsoft Edge</a></li>
+            </ul>
+
+            <h2>4. Consentimiento</h2>
+            <p>Cuando aceptas las cookies mediante el banner, nos autorizas a usar la información obtenida para las finalidades indicadas. Puedes cambiar tu decisión en cualquier momento accediendo a la configuración de cookies o borrándolas desde tu navegador.</p>
+
+            <h2>5. Actualizaciones</h2>
+            <p>Podemos actualizar esta política para adaptarla a cambios normativos o técnicos. Te recomendamos revisarla periódicamente.</p>
+        </div>
+    </main>
+
+    <!-- Footer will be inserted here by JavaScript -->
+    <div id="footer"></div>
+
+    <script type="module">
+        import { LegalPage } from '../js/components/legal-page.js';
+        import { loadNavigation } from '../js/components/navigation.js';
+        import { loadFooter } from '../js/components/footer.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadNavigation();
+            loadFooter();
+            LegalPage.initNavigation();
+        });
+    </script>
+</body>
+</html>

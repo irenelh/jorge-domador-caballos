@@ -1,0 +1,60 @@
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    :root {
+        --spacing: 80px;
+        --spacing-sm: 40px;
+    }
+
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .story-image {
+        order: -1;
+    }
+
+    .featured-video-container {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --spacing: 60px;
+        --spacing-sm: 30px;
+    }
+
+    .hero-content {
+        padding: 20px;
+        width: 100%;
+    }
+    
+    .hero .video-wrapper {
+        margin: 0;
+    }
+
+    .hero .featured-video-container {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    
+    .video-wrapper {
+        margin: 0 15px;
+    }
+
+    .timeline::before {
+        display: none;
+    }
+
+    .bio {
+        padding: 40px 30px;
+    }
+
+    .whatsapp-btn {
+        right: 20px;
+        bottom: 20px;
+        width: 60px;
+        height: 60px;
+    }
+}

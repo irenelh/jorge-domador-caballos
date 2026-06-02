@@ -1,0 +1,15 @@
+# Robots.txt - Jorge Sánchez Domador de Caballos
+# https://jorgeesanchez.com
+
+# Permitir todos los crawlers
+User-agent: *
+Allow: /
+
+# No bloquear ninguna página importante
+# Las páginas legales y de servicio deben ser rastreadas
+
+# Sitemap
+Sitemap: https://jorgeesanchez.com/sitemap.xml
+
+# Host preferido
+Host: https://jorgeesanchez.com

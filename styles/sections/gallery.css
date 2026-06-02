@@ -1,0 +1,128 @@
+.gallery-section {
+    padding: 60px 0;
+    background: var(--white);
+    position: relative;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    gap: 20px;
+    padding: 0;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    background-color: #f5f0e8; /* Add placeholder color during loading */
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.gallery-item.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    will-change: transform;
+}
+
+.gallery-item.large img {
+    aspect-ratio: 16/9;
+}
+
+.gallery-item:not(.large) img {
+    aspect-ratio: 4/3;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 992px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-section {
+        padding: 50px 0;
+    }
+    
+    .gallery-section .container {
+        padding: 0 15px;
+    }
+    
+    .gallery-section .section-header h2 {
+        font-size: clamp(1.8rem, 4vw, 2.3rem);
+    }
+    
+    .gallery-section .section-header p {
+        font-size: 1.05rem;
+    }
+    
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        grid-auto-rows: 200px;
+    }
+    
+    .gallery-item.large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+}
+
+@media (max-width: 576px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 200px;
+    }
+    
+    .gallery-item.large {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-section {
+        padding: 40px 0;
+    }
+    
+    .gallery-section .container {
+        padding: 0 10px;
+    }
+    
+    .gallery-section .section-header h2 {
+        font-size: clamp(1.6rem, 4vw, 2rem);
+    }
+    
+    .gallery-section .section-header p {
+        font-size: 1rem;
+    }
+    
+    .gallery-container {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        grid-auto-rows: 180px;
+    }
+    
+    .gallery-item.large {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
